@@ -24,6 +24,10 @@
 // letters than the writer could afford. "Could only afford one letter" turns
 // the "k" from rudeness into poverty, which is exactly the kind of specific,
 // vivid reversal the brief rewards. 79 characters, one line.
+// "Afford" does the work: it prices the reply in letters, so one letter is
+// all the writer had left after paying for the feelings.
+// It also answers the brief's "three paragraphs" directly: "read it twice"
+// is the proof the writer did the reading before failing the reply.
 // Running the program prints that one line, and nothing else — written out
 // directly so no extra blank line or formatting ever sneaks in.
 
